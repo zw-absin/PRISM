@@ -26,5 +26,9 @@ python train_net.py --config_file ./configs/RGBNT201/PRISM.yml
 python test_net.py --config_file ./configs/RGBNT201/PRISM.yml
 ```
 
+### Training Example
+- **RGBNT201**: [WEIGHT](https://pan.baidu.com/s/1PBv-r9nd3AVialXQirJOwQ)
+- **CODE**: 5ywd
+
 ### Acknowledgement
 Our code is based on [MambaPro](https://github.com/924973292/MambaPro)
