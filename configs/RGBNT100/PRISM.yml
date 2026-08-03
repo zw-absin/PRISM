@@ -1,5 +1,5 @@
 MODEL:
-  PRETRAIN_PATH_T: '/data/zhouwx/Re_Id/DeMo-master/Pretrained/ViT-B-16.pt'
+  PRETRAIN_PATH_T: 'your_pretrain_path'
   TRANSFORMER_TYPE: 'ViT-B-16'
   STRIDE_SIZE: [ 16, 16 ]
   SIE_CAMERA: True
@@ -29,7 +29,7 @@ DATALOADER:
 
 DATASETS:
   NAMES: ('RGBNT100')
-  ROOT_DIR: '/data/zhouwx/Dataset/Re-Id'
+  ROOT_DIR: 'your_data_path'
 
 SOLVER:
   BASE_LR: 0.00035
