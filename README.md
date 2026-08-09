@@ -13,6 +13,9 @@ Authors: Weixiang Zhou, Jiabei Zuo, Yuhao Wang, Cong Wang, Huchuan Lu, and Zhixu
 - **RGBNT100**: [Baidu Pan](https://pan.baidu.com/s/1xqqh7N4Lctm3RcUdskG0Ug) (Code: `rjin`)  
 - **MSVR310**: [Google Drive](https://drive.google.com/file/d/1IxI-fGiluPO_Ies6YjDHeTEuVYhFdYwD/view?usp=drive_link)
 
+### Datasets w/ Mask
+- **Three Datasets**: [Datasets](https://pan.baidu.com/s/1vfkZW3LrvRmn0C4UyTDWjA) (Code: `3ksi`)
+
 ### Pretrained Models
 - **CLIP**: [Baidu Pan](https://pan.baidu.com/s/1YPhaL0YgpI-TQ_pSzXHRKw) (Code: `52fu`)
 
